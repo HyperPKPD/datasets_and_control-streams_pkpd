@@ -1,0 +1,67 @@
+;; ============================================================================
+;; Run         : run101
+;; Purpose     : Base population PK model without covariate effects: the starting
+;;               model of the covariate analysis (nlmx cov -c nlmx.covar).
+;; Model       : 1-compartment oral (first-order absorption); combined proportional + additive residual error
+;; Data        : ../data/analysis.csv - 100 subject(s) in 3 group(s), simulated by nlmx
+;; Author      : Oskar Quintero
+;; Date        : 2026-12-03
+;; Version     : 1.0 - written by nlmx 4.44.0 (`nlmx generate`)
+;; ============================================================================
+$PROBLEM run101 base model - 1-compartment oral (first-order absorption)
+
+; --- Data --------------------------------------------------------------------
+; dose (AMT) in mg, concentrations (DV) in mg/L, time in hours
+; covariate units: WT kg, AGE years, EGFR mL/min/1.73m2, CRCL mL/min
+$INPUT ID TIME AMT RATE ADDL II EVID MDV DV CMT DVID GROUP DOSE WT AGE SEX EGFR CRCL BLQ
+; the responses (DVID = 2) are left out: this is the PK model
+$DATA ../data/analysis.csv IGNORE=@ IGNORE=(DVID.EQ.2)
+
+; --- Structural model --------------------------------------------------------
+$SUBROUTINES ADVAN2 TRANS2                  ; one compartment, first-order absorption
+
+$PK
+; Individual parameter = typical value * covariate effects * exp(ETA).
+; MU-referenced: MU_k = log(typical value), parameter = exp(MU_k + ETA(k)).
+MU_1 = LOG(THETA(1))                        ; log typical CL
+CL = EXP(MU_1 + ETA(1))                     ; individual clearance (L/h)
+MU_2 = LOG(THETA(2))                        ; log typical V
+V = EXP(MU_2 + ETA(2))                      ; individual central volume of distribution (L)
+KA = THETA(3)                               ; first-order absorption rate constant (1/h), no IIV
+S2 = V                                      ; scale: concentration (mg/L) = amount/volume
+
+$ERROR
+; combined proportional + additive residual error
+IPRED = F                                   ; individual prediction (mg/L)
+W = SQRT(THETA(4)**2*IPRED**2 + THETA(5)**2)  ; SD of the residual error
+IF (W.LE.0) W = 1E-6                        ; guard against a zero SD
+IRES = DV - IPRED                           ; individual residual
+IWRES = IRES/W                              ; individual weighted residual
+Y = IPRED + W*EPS(1)                        ; observation
+
+; --- Parameters --------------------------------------------------------------
+; initial values (in a fitted run: the final estimates)
+$THETA
+(0, 3.173229)                               ; THETA(1) TVCL: typical clearance (L/h)
+(0, 42.116027)                              ; THETA(2) TVV: typical central volume of distribution (L)
+(0, 1.067257)                               ; THETA(3) TVKA: typical first-order absorption rate constant (1/h)
+(0, 0.15638, 1)                             ; THETA(4) proportional residual error (SD as a fraction of IPRED)
+(0, 0.023277)                               ; THETA(5) additive residual error (SD, mg/L)
+$OMEGA
+0.166833                                    ; ETA(1) IIV CL (variance; CV ~ 41%)
+0.118506                                    ; ETA(2) IIV V (variance; CV ~ 34%)
+$SIGMA 1 FIX                                ; EPS(1): unit variance, scaled by W in $ERROR
+
+; --- Estimation --------------------------------------------------------------
+$ESTIMATION METHOD=1 INTERACTION MAXEVAL=9999 PRINT=5  ; FOCE with interaction
+$COVARIANCE PRINT=E                         ; standard errors; eigenvalues
+
+; --- Output tables (Xpose naming) --------------------------------------------
+; sdtab: observations, predictions and residuals
+$TABLE ID TIME EVID MDV DV IPRED PRED RES WRES CWRES IWRES CMT DVID GROUP DOSE BLQ
+       NOPRINT ONEHEADER FILE=sdtab101
+; patab: individual parameters and random effects
+$TABLE ID CL V KA ETA1 ETA2
+       NOPRINT ONEHEADER FIRSTONLY FILE=patab101
+; cotab: covariates
+$TABLE ID WT AGE SEX EGFR CRCL NOPRINT ONEHEADER FIRSTONLY FILE=cotab101

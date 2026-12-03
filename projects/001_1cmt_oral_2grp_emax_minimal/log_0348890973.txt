@@ -1,0 +1,232 @@
+================================================================
+nlmx 4.44.0
+command line : C:\Users\askph\Desktop\PROJECTS\RUST\COVARI~1\nlmx\target\release\nlmx.exe generate --output projects/001_1cmt_oral_2grp_emax_minimal --structure 1cmt-oral --groups 2 --doses 50,100 --pd-model emax --gof-plots --author Giulia Gunnarsson --seed 20262001
+started      : 2026-12-03 09:30:42 -0500
+log file     : projects/001_1cmt_oral_2grp_emax_minimal\log_0348890973.txt
+================================================================
+[   0.02s] [stage] [generating the PK/PD design] generating the PK/PD design
+[   0.02s] [info ] [generating the PK/PD design] PK/PD; 1-compartment oral (first-order absorption) with Emax direct effect; 2 group(s): Group 1 (50 × 50), Group 2 (50 × 100); 1 dose(s) every 24 h; 100 subject(s)
+[   0.03s] [debug] [generating the PK/PD design] wrote analysis.csv (106032 bytes)
+[   0.03s] [debug] [generating the PK/PD design] wrote units.csv (300 bytes)
+[   0.04s] [debug] [generating the PK/PD design] wrote truth.ctl (5769 bytes)
+[   0.06s] [stage] [simulating the dataset from the truth model] simulating the dataset from the truth model
+[   0.07s] [ok   ] [simulating the dataset from the truth model] control stream parsed: 14 record(s), 19 $INPUT column(s), 9 THETA, 4 ETA, 1 EPS
+[   0.07s] [info ] [simulating the dataset from the truth model] reading dataset `projects/001_1cmt_oral_2grp_emax_minimal\data\analysis.csv`
+[   0.07s] [info ] [simulating the dataset from the truth model] data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+[   0.07s] [debug] [simulating the dataset from the truth model]   delimiter comma; header present; columns: ID,TIME,AMT,RATE,ADDL,II,EVID,MDV,DV,CMT,DVID,GROUP,DOSE,WT,AGE,SEX,EGFR,CRCL,BLQ
+[   0.07s] [ok   ] [simulating the dataset from the truth model] dataset accepted: 2000 rows, 1900 observations, 100 dose records, 100 subjects (0 without observations dropped)
+[   0.10s] [debug] [simulating the dataset from the truth model] wrote analysis.csv (134988 bytes)
+[   0.10s] [info ] [simulating the dataset from the truth model] reading dataset `projects/001_1cmt_oral_2grp_emax_minimal\data\analysis.csv`
+[   0.11s] [info ] [simulating the dataset from the truth model] data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+[   0.11s] [debug] [simulating the dataset from the truth model]   delimiter comma; header present; columns: ID,TIME,AMT,RATE,ADDL,II,EVID,MDV,DV,CMT,DVID,GROUP,DOSE,WT,AGE,SEX,EGFR,CRCL,BLQ
+[   0.11s] [ok   ] [simulating the dataset from the truth model] dataset accepted: 2000 rows, 1900 observations, 100 dose records, 100 subjects (0 without observations dropped)
+[   0.11s] [ok   ] [simulating the dataset from the truth model] dataset: 100 subjects, 1900 observations (PK/PD)
+[   0.11s] [debug] [simulating the dataset from the truth model] wrote run101.ctl (4036 bytes)
+[   0.11s] [debug] [simulating the dataset from the truth model] parsing control stream `projects/001_1cmt_oral_2grp_emax_minimal\models\run101.ctl`
+[   0.12s] [ok   ] [simulating the dataset from the truth model] control stream parsed: 14 record(s), 19 $INPUT column(s), 5 THETA, 2 ETA, 1 EPS, 1 IGNORE and 0 ACCEPT condition(s)
+[   0.12s] [info ] [simulating the dataset from the truth model] reading dataset `projects/001_1cmt_oral_2grp_emax_minimal\data\analysis.csv`
+[   0.12s] [info ] [simulating the dataset from the truth model] data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+[   0.12s] [debug] [simulating the dataset from the truth model]   delimiter comma; header present; columns: ID,TIME,AMT,RATE,ADDL,II,EVID,MDV,DV,CMT,DVID,GROUP,DOSE,WT,AGE,SEX,EGFR,CRCL,BLQ
+[   0.13s] [info ] [simulating the dataset from the truth model] 1000 record(s) excluded by $DATA IGNORE/ACCEPT rules
+[   0.13s] [ok   ] [simulating the dataset from the truth model] dataset accepted: 1000 rows, 900 observations, 100 dose records, 100 subjects (0 without observations dropped)
+[   0.13s] [stage] [fitting the PK model (run101) to the concentrations] fitting the PK model (run101) to the concentrations
+[   0.20s] [debug] [fitting the PK model (run101) to the concentrations] fit of run101: iteration 1 OFV -1923.4982 (decrease 8.71e1)
+[   0.23s] [debug] [fitting the PK model (run101) to the concentrations] fit of run101: iteration 2 OFV -2063.2680 (decrease 1.40e2)
+[   0.26s] [debug] [fitting the PK model (run101) to the concentrations] fit of run101: iteration 3 OFV -2077.6053 (decrease 1.43e1)
+[   0.29s] [debug] [fitting the PK model (run101) to the concentrations] fit of run101: iteration 4 OFV -2080.1463 (decrease 2.54e0)
+[   0.31s] [debug] [fitting the PK model (run101) to the concentrations] fit of run101: iteration 5 OFV -2080.2880 (decrease 1.42e-1)
+[   0.34s] [debug] [fitting the PK model (run101) to the concentrations] fit of run101: iteration 6 OFV -2080.3135 (decrease 2.56e-2)
+[   0.37s] [debug] [fitting the PK model (run101) to the concentrations] fit of run101: iteration 7 OFV -2080.3199 (decrease 6.35e-3)
+[   0.39s] [debug] [fitting the PK model (run101) to the concentrations] fit of run101: iteration 8 OFV -2080.3529 (decrease 3.30e-2)
+[   0.42s] [debug] [fitting the PK model (run101) to the concentrations] fit of run101: iteration 9 OFV -2080.3607 (decrease 7.80e-3)
+[   0.44s] [debug] [fitting the PK model (run101) to the concentrations] fit of run101: iteration 10 OFV -2080.3636 (decrease 2.93e-3)
+[   0.47s] [debug] [fitting the PK model (run101) to the concentrations] fit of run101: iteration 11 OFV -2080.3636 (decrease 1.01e-5)
+[   0.50s] [debug] [fitting the PK model (run101) to the concentrations] fit of run101: iteration 12 OFV -2080.3636 (decrease 7.89e-7)
+[   0.52s] [ok   ] [fitting the PK model (run101) to the concentrations] fit of run101: OFV = -2080.3636 after 13 iteration(s) (converged), THETA = [3.2678, 42.7230, 1.0703, 0.1497, 0.0121]
+[   0.52s] [stage] [covariance step (observed information at the optimum)] covariance step (observed information at the optimum)
+[   0.63s] [debug] [covariance step (observed information at the optimum)] wrote run101.ext (2682 bytes)
+[   0.63s] [debug] [covariance step (observed information at the optimum)] wrote run101.cov (973 bytes)
+[   0.63s] [debug] [covariance step (observed information at the optimum)] wrote run101.cor (973 bytes)
+[   0.63s] [debug] [covariance step (observed information at the optimum)] wrote run101.coi (973 bytes)
+[   0.63s] [debug] [covariance step (observed information at the optimum)] wrote run101.ctl (4036 bytes)
+[   0.64s] [debug] [covariance step (observed information at the optimum)] wrote run101.phi (12237 bytes)
+[   0.64s] [info ] [covariance step (observed information at the optimum)] transcript: projects/001_1cmt_oral_2grp_emax_minimal\log_0348890973.txt
+[   0.64s] [stage] [goodness-of-fit plots of run101 (PK model, concentrations (mg/L))] goodness-of-fit plots of run101 (PK model, concentrations (mg/L))
+[   0.65s] [debug] [goodness-of-fit plots of run101 (PK model, concentrations (mg/L))] using 20 worker thread(s)
+[   0.65s] [info ] [goodness-of-fit plots of run101 (PK model, concentrations (mg/L))] command-line overrides applied: approximation=foce-i, seed=20262001
+[   0.65s] [stage] [parsing the control stream] parsing the control stream
+[   0.65s] [debug] [parsing the control stream] parsing control stream `projects/001_1cmt_oral_2grp_emax_minimal\models\run101.ctl`
+[   0.65s] [ok   ] [parsing the control stream] control stream parsed: 14 record(s), 19 $INPUT column(s), 5 THETA, 2 ETA, 1 EPS, 1 IGNORE and 0 ACCEPT condition(s)
+[   0.65s] [info ] [parsing the control stream] initial estimates from `projects/001_1cmt_oral_2grp_emax_minimal\models\run101.ext`
+[   0.65s] [debug] [parsing the control stream] parsing .ext `projects/001_1cmt_oral_2grp_emax_minimal\models\run101.ext`
+[   0.65s] [ok   ] [parsing the control stream] read 9 final estimate(s) from .ext, OFV = -2080.3640
+[   0.65s] [debug] [parsing the control stream] frozen state: 5 THETA, OMEGA 2x2, SIGMA 1x1
+[   0.65s] [stage] [reading the dataset] reading the dataset
+[   0.65s] [info ] [reading the dataset] reading dataset `projects/001_1cmt_oral_2grp_emax_minimal\models\../data/analysis.csv`
+[   0.65s] [info ] [reading the dataset] data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+[   0.65s] [debug] [reading the dataset]   delimiter comma; header present; columns: ID,TIME,AMT,RATE,ADDL,II,EVID,MDV,DV,CMT,DVID,GROUP,DOSE,WT,AGE,SEX,EGFR,CRCL,BLQ
+[   0.66s] [info ] [reading the dataset] 1000 record(s) excluded by $DATA IGNORE/ACCEPT rules
+[   0.66s] [ok   ] [reading the dataset] dataset accepted: 1000 rows, 900 observations, 100 dose records, 100 subjects (0 without observations dropped)
+[   0.66s] [info ] [reading the dataset] carried into predictions.csv: DVID
+[   0.66s] [ok   ] [reading the dataset] model: ADVAN2 TRANS2: one compartment with first-order absorption; 5 THETA, 2 ETA, 1 EPS; 100 subjects, 900 observations
+[   0.66s] [info ] [reading the dataset] estimating 7 parameter(s) by foce_i (2 fixed); 2 ETA(s) integrated
+[   0.66s] [info ] [reading the dataset] initial OFV -2080.3636
+[   0.66s] [stage] [evaluation at the initial estimates (no estimation)] evaluation at the initial estimates (no estimation)
+[   0.66s] [stage] [individual estimates and predictions] individual estimates and predictions
+[   0.67s] [stage] [writing results] writing results
+[   0.67s] [debug] [writing results] wrote run101.ext (693 bytes)
+[   0.67s] [debug] [writing results] wrote run101.phi (12237 bytes)
+[   0.67s] [debug] [writing results] wrote run101.ctl (4061 bytes)
+[   0.67s] [debug] [writing results] wrote parameters.csv (827 bytes)
+[   0.67s] [debug] [writing results] wrote fit_command.txt (307 bytes)
+[   0.68s] [debug] [writing results] wrote predictions.csv (182110 bytes)
+[   0.68s] [debug] [writing results] wrote fit_summary.txt (3160 bytes)
+[   0.68s] [debug] [writing results] wrote data_columns.csv (346 bytes)
+[   0.68s] [debug] [writing results] wrote fit_summary.json (3956 bytes)
+[   0.77s] [debug] [writing results] wrote plots/gof_dv_pred.png (317271 bytes)
+[   0.77s] [debug] [writing results] wrote plots/gof_dv_ipred.png (323653 bytes)
+[   0.77s] [debug] [writing results] wrote plots/gof_cwres_time.png (334731 bytes)
+[   0.77s] [debug] [writing results] wrote plots/gof_cwres_pred.png (381885 bytes)
+[   0.77s] [debug] [writing results] wrote plots/gof_iwres_ipred.png (426666 bytes)
+[   0.77s] [debug] [writing results] wrote plots/eta_dist_ETA1.png (297610 bytes)
+[   0.77s] [debug] [writing results] wrote plots/eta_dist_ETA2.png (293413 bytes)
+[   0.77s] [debug] [writing results] wrote plots/eta_pairs.png (273809 bytes)
+[   0.77s] [ok   ] [writing results] 8 publication plot(s) in plots/ (png, 2100×1500 px at 300 dpi)
+[   0.78s] [debug] [writing results] wrote report.html (547061 bytes)
+[   0.80s] [debug] [writing results] wrote checksums.sha256 (1519 bytes)
+[   0.80s] [ok   ] [writing results] 19 output file(s) written
+[   0.80s] [info ] [writing results] fit complete — OFV -2080.3636 (converged)
+[   0.86s] [ok   ] [writing results] 6 goodness-of-fit plot(s) of run101 (PK model, concentrations (mg/L)) in gof/
+[   0.86s] [debug] [writing results] wrote run201.ctl (5590 bytes)
+[   0.86s] [debug] [writing results] parsing control stream `projects/001_1cmt_oral_2grp_emax_minimal\models\run201.ctl`
+[   0.87s] [ok   ] [writing results] control stream parsed: 14 record(s), 19 $INPUT column(s), 9 THETA, 4 ETA, 1 EPS
+[   0.87s] [info ] [writing results] reading dataset `projects/001_1cmt_oral_2grp_emax_minimal\data\analysis.csv`
+[   0.87s] [info ] [writing results] data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+[   0.87s] [debug] [writing results]   delimiter comma; header present; columns: ID,TIME,AMT,RATE,ADDL,II,EVID,MDV,DV,CMT,DVID,GROUP,DOSE,WT,AGE,SEX,EGFR,CRCL,BLQ
+[   0.87s] [ok   ] [writing results] dataset accepted: 2000 rows, 1900 observations, 100 dose records, 100 subjects (0 without observations dropped)
+[   0.87s] [stage] [fitting the PK/PD model (run201, population PK parameters fixed)] fitting the PK/PD model (run201, population PK parameters fixed)
+[   1.01s] [debug] [fitting the PK/PD model (run201, population PK parameters fixed)] fit of run201: iteration 1 OFV -239.4682 (decrease 4.01e1)
+[   1.06s] [debug] [fitting the PK/PD model (run201, population PK parameters fixed)] fit of run201: iteration 2 OFV -399.7046 (decrease 1.60e2)
+[   1.12s] [debug] [fitting the PK/PD model (run201, population PK parameters fixed)] fit of run201: iteration 3 OFV -462.9385 (decrease 6.32e1)
+[   1.19s] [debug] [fitting the PK/PD model (run201, population PK parameters fixed)] fit of run201: iteration 4 OFV -508.4446 (decrease 4.55e1)
+[   1.25s] [debug] [fitting the PK/PD model (run201, population PK parameters fixed)] fit of run201: iteration 5 OFV -517.3953 (decrease 8.95e0)
+[   1.30s] [debug] [fitting the PK/PD model (run201, population PK parameters fixed)] fit of run201: iteration 6 OFV -520.0476 (decrease 2.65e0)
+[   1.36s] [debug] [fitting the PK/PD model (run201, population PK parameters fixed)] fit of run201: iteration 7 OFV -520.3029 (decrease 2.55e-1)
+[   1.42s] [debug] [fitting the PK/PD model (run201, population PK parameters fixed)] fit of run201: iteration 8 OFV -520.3240 (decrease 2.11e-2)
+[   1.47s] [debug] [fitting the PK/PD model (run201, population PK parameters fixed)] fit of run201: iteration 9 OFV -520.3258 (decrease 1.85e-3)
+[   1.53s] [debug] [fitting the PK/PD model (run201, population PK parameters fixed)] fit of run201: iteration 10 OFV -520.3259 (decrease 9.14e-5)
+[   1.58s] [debug] [fitting the PK/PD model (run201, population PK parameters fixed)] fit of run201: iteration 11 OFV -520.3260 (decrease 1.66e-5)
+[   1.64s] [debug] [fitting the PK/PD model (run201, population PK parameters fixed)] fit of run201: iteration 12 OFV -520.3260 (decrease 4.85e-6)
+[   1.69s] [debug] [fitting the PK/PD model (run201, population PK parameters fixed)] fit of run201: iteration 13 OFV -520.3260 (decrease 2.61e-7)
+[   1.74s] [debug] [fitting the PK/PD model (run201, population PK parameters fixed)] fit of run201: iteration 14 OFV -520.3260 (decrease 1.08e-8)
+[   1.74s] [ok   ] [fitting the PK/PD model (run201, population PK parameters fixed)] fit of run201: OFV = -520.3260 after 15 iteration(s) (converged), THETA = [3.2678, 42.7230, 1.0703, 0.1497, 0.0121, 10.2192, 19.4298, 0.9087, 1.0287]
+[   1.74s] [stage] [covariance step (observed information at the optimum)] covariance step (observed information at the optimum)
+[   1.92s] [debug] [covariance step (observed information at the optimum)] wrote run201.ext (5914 bytes)
+[   1.92s] [debug] [covariance step (observed information at the optimum)] wrote run201.cov (762 bytes)
+[   1.92s] [debug] [covariance step (observed information at the optimum)] wrote run201.cor (762 bytes)
+[   1.92s] [debug] [covariance step (observed information at the optimum)] wrote run201.coi (762 bytes)
+[   1.92s] [debug] [covariance step (observed information at the optimum)] wrote run201.ctl (5590 bytes)
+[   1.96s] [debug] [covariance step (observed information at the optimum)] wrote run201.phi (26781 bytes)
+[   1.96s] [stage] [goodness-of-fit plots of run201 (DVID 1: concentrations (mg/L))] goodness-of-fit plots of run201 (DVID 1: concentrations (mg/L))
+[   1.96s] [debug] [goodness-of-fit plots of run201 (DVID 1: concentrations (mg/L))] using 20 worker thread(s)
+[   1.96s] [info ] [goodness-of-fit plots of run201 (DVID 1: concentrations (mg/L))] command-line overrides applied: approximation=foce-i, seed=20262001
+[   1.96s] [stage] [parsing the control stream] parsing the control stream
+[   1.96s] [debug] [parsing the control stream] parsing control stream `projects/001_1cmt_oral_2grp_emax_minimal\models\run201.ctl`
+[   1.96s] [ok   ] [parsing the control stream] control stream parsed: 14 record(s), 19 $INPUT column(s), 9 THETA, 4 ETA, 1 EPS
+[   1.96s] [info ] [parsing the control stream] initial estimates from `projects/001_1cmt_oral_2grp_emax_minimal\models\run201.ext`
+[   1.96s] [debug] [parsing the control stream] parsing .ext `projects/001_1cmt_oral_2grp_emax_minimal\models\run201.ext`
+[   1.96s] [ok   ] [parsing the control stream] read 20 final estimate(s) from .ext, OFV = -520.3260
+[   1.96s] [debug] [parsing the control stream] frozen state: 9 THETA, OMEGA 4x4, SIGMA 1x1
+[   1.96s] [stage] [reading the dataset] reading the dataset
+[   1.96s] [info ] [reading the dataset] reading dataset `projects/001_1cmt_oral_2grp_emax_minimal\models\../data/analysis.csv`
+[   1.96s] [info ] [reading the dataset] data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+[   1.96s] [debug] [reading the dataset]   delimiter comma; header present; columns: ID,TIME,AMT,RATE,ADDL,II,EVID,MDV,DV,CMT,DVID,GROUP,DOSE,WT,AGE,SEX,EGFR,CRCL,BLQ
+[   1.96s] [ok   ] [reading the dataset] dataset accepted: 2000 rows, 1900 observations, 100 dose records, 100 subjects (0 without observations dropped)
+[   1.97s] [info ] [reading the dataset] carried into predictions.csv: DVID
+[   1.97s] [ok   ] [reading the dataset] model: ADVAN2 TRANS2: one compartment with first-order absorption; 9 THETA, 4 ETA, 1 EPS; 100 subjects, 1900 observations
+[   1.97s] [info ] [reading the dataset] estimating 6 parameter(s) by foce_i (14 fixed); 4 ETA(s) integrated
+[   1.98s] [info ] [reading the dataset] initial OFV -520.3260
+[   1.98s] [stage] [evaluation at the initial estimates (no estimation)] evaluation at the initial estimates (no estimation)
+[   1.98s] [stage] [individual estimates and predictions] individual estimates and predictions
+[   1.98s] [stage] [writing results] writing results
+[   1.98s] [debug] [writing results] wrote run201.ext (1309 bytes)
+[   1.99s] [debug] [writing results] wrote run201.phi (26781 bytes)
+[   1.99s] [debug] [writing results] wrote run201.ctl (5536 bytes)
+[   1.99s] [debug] [writing results] wrote parameters.csv (1399 bytes)
+[   1.99s] [debug] [writing results] wrote fit_command.txt (307 bytes)
+[   2.00s] [debug] [writing results] wrote predictions.csv (459088 bytes)
+[   2.00s] [debug] [writing results] wrote fit_summary.txt (4038 bytes)
+[   2.00s] [debug] [writing results] wrote data_columns.csv (346 bytes)
+[   2.00s] [debug] [writing results] wrote fit_summary.json (6389 bytes)
+[   2.00s] [info ] [writing results] goodness-of-fit plots: 900 observations; filter: DVID == 1
+[   2.07s] [debug] [writing results] wrote plots/gof_dv_pred.png (325913 bytes)
+[   2.07s] [debug] [writing results] wrote plots/gof_dv_ipred.png (332277 bytes)
+[   2.07s] [debug] [writing results] wrote plots/gof_cwres_time.png (342659 bytes)
+[   2.07s] [debug] [writing results] wrote plots/gof_cwres_pred.png (389873 bytes)
+[   2.07s] [debug] [writing results] wrote plots/gof_iwres_ipred.png (436914 bytes)
+[   2.07s] [debug] [writing results] wrote plots/eta_dist_ETA1.png (293201 bytes)
+[   2.07s] [debug] [writing results] wrote plots/eta_dist_ETA2.png (279416 bytes)
+[   2.07s] [debug] [writing results] wrote plots/eta_dist_ETA3.png (313498 bytes)
+[   2.07s] [debug] [writing results] wrote plots/eta_dist_ETA4.png (301069 bytes)
+[   2.07s] [debug] [writing results] wrote plots/eta_pairs.png (492777 bytes)
+[   2.07s] [ok   ] [writing results] 10 publication plot(s) in plots/ (png, 2100×1500 px at 300 dpi)
+[   2.09s] [debug] [writing results] wrote report.html (594529 bytes)
+[   2.11s] [debug] [writing results] wrote checksums.sha256 (1699 bytes)
+[   2.11s] [ok   ] [writing results] 21 output file(s) written
+[   2.11s] [info ] [writing results] fit complete — OFV -520.3260 (converged)
+[   2.18s] [ok   ] [writing results] 6 goodness-of-fit plot(s) of run201 (concentrations (mg/L)) in gof/
+[   2.18s] [stage] [goodness-of-fit plots of run201 (DVID 2: responses)] goodness-of-fit plots of run201 (DVID 2: responses)
+[   2.18s] [debug] [goodness-of-fit plots of run201 (DVID 2: responses)] using 20 worker thread(s)
+[   2.18s] [info ] [goodness-of-fit plots of run201 (DVID 2: responses)] command-line overrides applied: approximation=foce-i, seed=20262001
+[   2.18s] [stage] [parsing the control stream] parsing the control stream
+[   2.18s] [debug] [parsing the control stream] parsing control stream `projects/001_1cmt_oral_2grp_emax_minimal\models\run201.ctl`
+[   2.18s] [ok   ] [parsing the control stream] control stream parsed: 14 record(s), 19 $INPUT column(s), 9 THETA, 4 ETA, 1 EPS
+[   2.19s] [info ] [parsing the control stream] initial estimates from `projects/001_1cmt_oral_2grp_emax_minimal\models\run201.ext`
+[   2.19s] [debug] [parsing the control stream] parsing .ext `projects/001_1cmt_oral_2grp_emax_minimal\models\run201.ext`
+[   2.19s] [ok   ] [parsing the control stream] read 20 final estimate(s) from .ext, OFV = -520.3260
+[   2.19s] [debug] [parsing the control stream] frozen state: 9 THETA, OMEGA 4x4, SIGMA 1x1
+[   2.19s] [stage] [reading the dataset] reading the dataset
+[   2.19s] [info ] [reading the dataset] reading dataset `projects/001_1cmt_oral_2grp_emax_minimal\models\../data/analysis.csv`
+[   2.19s] [info ] [reading the dataset] data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+[   2.19s] [debug] [reading the dataset]   delimiter comma; header present; columns: ID,TIME,AMT,RATE,ADDL,II,EVID,MDV,DV,CMT,DVID,GROUP,DOSE,WT,AGE,SEX,EGFR,CRCL,BLQ
+[   2.20s] [ok   ] [reading the dataset] dataset accepted: 2000 rows, 1900 observations, 100 dose records, 100 subjects (0 without observations dropped)
+[   2.21s] [info ] [reading the dataset] carried into predictions.csv: DVID
+[   2.21s] [ok   ] [reading the dataset] model: ADVAN2 TRANS2: one compartment with first-order absorption; 9 THETA, 4 ETA, 1 EPS; 100 subjects, 1900 observations
+[   2.22s] [info ] [reading the dataset] estimating 6 parameter(s) by foce_i (14 fixed); 4 ETA(s) integrated
+[   2.23s] [info ] [reading the dataset] initial OFV -520.3260
+[   2.23s] [stage] [evaluation at the initial estimates (no estimation)] evaluation at the initial estimates (no estimation)
+[   2.23s] [stage] [individual estimates and predictions] individual estimates and predictions
+[   2.23s] [stage] [writing results] writing results
+[   2.23s] [debug] [writing results] wrote run201.ext (1309 bytes)
+[   2.23s] [debug] [writing results] wrote run201.phi (26781 bytes)
+[   2.23s] [debug] [writing results] wrote run201.ctl (5536 bytes)
+[   2.23s] [debug] [writing results] wrote parameters.csv (1399 bytes)
+[   2.24s] [debug] [writing results] wrote fit_command.txt (307 bytes)
+[   2.25s] [debug] [writing results] wrote predictions.csv (459088 bytes)
+[   2.25s] [debug] [writing results] wrote fit_summary.txt (4038 bytes)
+[   2.25s] [debug] [writing results] wrote data_columns.csv (346 bytes)
+[   2.25s] [debug] [writing results] wrote fit_summary.json (6389 bytes)
+[   2.25s] [info ] [writing results] goodness-of-fit plots: 1000 observations; filter: DVID == 2
+[   2.34s] [debug] [writing results] wrote plots/gof_dv_pred.png (364996 bytes)
+[   2.34s] [debug] [writing results] wrote plots/gof_dv_ipred.png (378476 bytes)
+[   2.34s] [debug] [writing results] wrote plots/gof_cwres_time.png (342641 bytes)
+[   2.34s] [debug] [writing results] wrote plots/gof_cwres_pred.png (381705 bytes)
+[   2.34s] [debug] [writing results] wrote plots/gof_iwres_ipred.png (472105 bytes)
+[   2.34s] [debug] [writing results] wrote plots/eta_dist_ETA1.png (293201 bytes)
+[   2.34s] [debug] [writing results] wrote plots/eta_dist_ETA2.png (279416 bytes)
+[   2.34s] [debug] [writing results] wrote plots/eta_dist_ETA3.png (313498 bytes)
+[   2.34s] [debug] [writing results] wrote plots/eta_dist_ETA4.png (301069 bytes)
+[   2.35s] [debug] [writing results] wrote plots/eta_pairs.png (492777 bytes)
+[   2.35s] [ok   ] [writing results] 10 publication plot(s) in plots/ (png, 2100×1500 px at 300 dpi)
+[   2.36s] [debug] [writing results] wrote report.html (656419 bytes)
+[   2.39s] [debug] [writing results] wrote checksums.sha256 (1699 bytes)
+[   2.39s] [ok   ] [writing results] 21 output file(s) written
+[   2.39s] [info ] [writing results] fit complete — OFV -520.3260 (converged)
+[   2.51s] [ok   ] [writing results] 6 goodness-of-fit plot(s) of run201 (responses) in gof/
+[   2.51s] [debug] [writing results] wrote nlmx.covar (532 bytes)
+[   2.51s] [debug] [writing results] wrote nlmx.vpc (265 bytes)
+[   2.52s] [debug] [writing results] wrote nlmx.gen (1039 bytes)
+[   2.52s] [debug] [writing results] wrote groups.csv (62 bytes)
+[   2.52s] [debug] [writing results] wrote README.md (2579 bytes)
+[   2.70s] [debug] [writing results] wrote checksums.sha256 (3468 bytes)
+[   2.70s] [ok   ] [writing results] PK/PD project generated — total elapsed 2.70s

@@ -1,0 +1,6 @@
+TABLE NO.     1: First Order Conditional Estimation with Interaction
+ NAME                 THETA6        THETA7        THETA8    OMEGA(3,3)
+ THETA6          2.022171E-1  -2.695217E-1   7.845885E-3  -4.730975E-2
+ THETA7         -2.695217E-1   8.047029E-2  -1.205137E-2   1.003219E-1
+ THETA8          7.845885E-3  -1.205137E-2   2.407413E-2  -1.300832E-2
+ OMEGA(3,3)     -4.730975E-2   1.003219E-1  -1.300832E-2   5.612772E-3
