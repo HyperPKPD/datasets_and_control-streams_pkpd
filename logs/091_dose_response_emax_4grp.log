@@ -1,0 +1,57 @@
+   0.00s info  dose-response design without --doses: four groups at 10, 30, 100 and 300 mg
+   0.00s stage generating the PK/PD design
+   0.00s info  PD-only, dose-response; no PK model with Emax direct effect; 4 group(s): 10 mg (20 × 10), 30 mg (20 × 30), 100 mg (20 × 100), 300 mg (20 × 300); 1 dose(s) every 24 h; 80 subject(s)
+   0.01s stage simulating the dataset from the truth model
+   0.01s ok    control stream parsed: 12 record(s), 19 $INPUT column(s), 4 THETA, 2 ETA, 1 EPS
+   0.01s info  reading dataset `projects/091_dose_response_emax_4grp/data/analysis.csv`
+   0.01s info  data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+   0.01s info  this is a $PRED model: AMT, RATE, SS, II and ADDL are ordinary data items here (they are PREDPP items), so no dose is inferred from them
+   0.01s ok    dataset accepted: 800 rows, 800 observations, 0 dose records, 80 subjects (0 without observations dropped)
+   0.01s info  reading dataset `projects/091_dose_response_emax_4grp/data/analysis.csv`
+   0.01s info  data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+   0.02s info  this is a $PRED model: AMT, RATE, SS, II and ADDL are ordinary data items here (they are PREDPP items), so no dose is inferred from them
+   0.02s ok    dataset accepted: 800 rows, 800 observations, 0 dose records, 80 subjects (0 without observations dropped)
+   0.02s ok    dataset: 80 subjects, 800 observations (PD-only, dose-response)
+   0.02s ok    control stream parsed: 12 record(s), 19 $INPUT column(s), 4 THETA, 2 ETA, 1 EPS
+   0.02s info  reading dataset `projects/091_dose_response_emax_4grp/data/analysis.csv`
+   0.02s info  data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+   0.02s info  this is a $PRED model: AMT, RATE, SS, II and ADDL are ordinary data items here (they are PREDPP items), so no dose is inferred from them
+   0.02s ok    dataset accepted: 800 rows, 800 observations, 0 dose records, 80 subjects (0 without observations dropped)
+   0.02s stage fitting the PD model (run201)
+   0.76s ok    fit of run201: OFV = 1073.8730 after 23 iteration(s) (converged), THETA = [8.9172, 21.5050, 47.7212, 0.9741]
+   0.76s stage covariance step (observed information at the optimum)
+   0.89s info  transcript: projects/091_dose_response_emax_4grp/log_4438224336.txt
+   0.89s stage goodness-of-fit plots of run201 (DVID 2: responses)
+   0.89s info  command-line overrides applied: approximation=foce-i, seed=20262091
+   0.89s stage parsing the control stream
+   0.89s ok    control stream parsed: 12 record(s), 19 $INPUT column(s), 4 THETA, 2 ETA, 1 EPS
+   0.89s info  initial estimates from `projects/091_dose_response_emax_4grp/models/run201.ext`
+   0.89s ok    read 8 final estimate(s) from .ext, OFV = 1073.8730
+   0.89s stage reading the dataset
+   0.89s info  reading dataset `projects/091_dose_response_emax_4grp/models/../data/analysis.csv`
+   0.89s info  data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+   0.89s info  this is a $PRED model: AMT, RATE, SS, II and ADDL are ordinary data items here (they are PREDPP items), so no dose is inferred from them
+   0.89s ok    dataset accepted: 800 rows, 800 observations, 0 dose records, 80 subjects (0 without observations dropped)
+   0.90s info  carried into predictions.csv: DVID
+   0.90s ok    model: $PRED model; 4 THETA, 2 ETA, 1 EPS; 80 subjects, 800 observations
+   0.90s info  estimating 6 parameter(s) by foce_i (2 fixed); 2 ETA(s) integrated
+   0.90s info  initial OFV 1073.8730
+   0.90s stage evaluation at the initial estimates (no estimation)
+   0.90s stage individual estimates and predictions
+   0.91s warn  ETA(2) ~ ETA(1): r = -0.94 (individual estimates; consider OMEGA BLOCK)
+   0.91s stage writing results
+   0.91s info  goodness-of-fit plots: 800 observations; filter: DVID == 2
+   1.06s ok    8 publication plot(s) in plots/ (png, 2100×1500 px at 300 dpi)
+   1.07s ok    19 output file(s) written
+   1.07s info  fit complete — OFV 1073.8730 (converged)
+   1.12s ok    6 goodness-of-fit plot(s) of run201 (responses) in gof/
+Generated PD-only, dose-response project written to projects/091_dose_response_emax_4grp
+  PD: Emax direct effect
+  group 1 10 mg            dose 10       20 subjects
+  group 2 30 mg            dose 30       20 subjects
+  group 3 100 mg           dose 100      20 subjects
+  group 4 300 mg           dose 300      20 subjects
+  models/run201 — PD model (Emax direct effect), OFV 1073.873: E0 8.9172 (truth 10), EMAX 21.505 (truth 20), ED50 47.7212 (truth 50).
+  gof/ — goodness-of-fit plots, one set per run and endpoint (DV vs PRED, DV vs IPRED, CWRES vs TIME, CWRES vs PRED, IWRES vs IPRED, and DV with IPRED vs TIME, or DV with PRED vs DOSE in a dose-response design): run201_pd (responses); each file name ends with the run and the endpoint, for example gof_dv_pred_run201_pd.png.
+Next: nlmx fit projects/091_dose_response_emax_4grp/models/run201.ctl
+   1.12s ok    PK/PD project generated — total elapsed 1.12s

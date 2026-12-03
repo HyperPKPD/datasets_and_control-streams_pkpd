@@ -1,0 +1,105 @@
+   0.00s stage generating the PK/PD design
+   0.00s info  PK/PD; 1-compartment IV infusion, $DES (ADVAN13) with effect compartment (biophase) with an Emax effect; 4 group(s): Group 1 (25 × 100), Group 2 (25 × 200), Group 3 (25 × 300), Group 4 (25 × 400); 1 dose(s) every 24 h; 100 subject(s)
+   0.02s stage simulating the dataset from the truth model
+   0.02s ok    control stream parsed: 16 record(s), 19 $INPUT column(s), 9 THETA, 4 ETA, 1 EPS
+   0.02s info  reading dataset `projects/067_icu_sedation_1cmt_infusion_4grp_biophase/data/analysis.csv`
+   0.02s info  data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+   0.02s ok    dataset accepted: 1800 rows, 1700 observations, 100 dose records, 100 subjects (0 without observations dropped)
+   0.03s info  reading dataset `projects/067_icu_sedation_1cmt_infusion_4grp_biophase/data/analysis.csv`
+   0.03s info  data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+   0.04s ok    dataset accepted: 1800 rows, 1700 observations, 100 dose records, 100 subjects (0 without observations dropped)
+   0.04s ok    dataset: 100 subjects, 1700 observations (PK/PD)
+   0.04s ok    control stream parsed: 14 record(s), 19 $INPUT column(s), 4 THETA, 2 ETA, 1 EPS, 1 IGNORE and 0 ACCEPT condition(s)
+   0.04s info  reading dataset `projects/067_icu_sedation_1cmt_infusion_4grp_biophase/data/analysis.csv`
+   0.04s info  data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+   0.04s info  900 record(s) excluded by $DATA IGNORE/ACCEPT rules
+   0.04s ok    dataset accepted: 900 rows, 800 observations, 100 dose records, 100 subjects (0 without observations dropped)
+   0.04s stage fitting the PK model (run101) to the concentrations
+   0.51s ok    fit of run101: OFV = -972.3482 after 10 iteration(s) (converged), THETA = [11.5121, 55.2282, 0.1567, 0.0160]
+   0.51s stage covariance step (observed information at the optimum)
+   0.68s info  transcript: projects/067_icu_sedation_1cmt_infusion_4grp_biophase/log_3120087195.txt
+   0.68s stage goodness-of-fit plots of run101 (PK model, concentrations (mg/L))
+   0.68s info  command-line overrides applied: approximation=foce-i, seed=20262067
+   0.68s stage parsing the control stream
+   0.68s ok    control stream parsed: 14 record(s), 19 $INPUT column(s), 4 THETA, 2 ETA, 1 EPS, 1 IGNORE and 0 ACCEPT condition(s)
+   0.68s info  initial estimates from `projects/067_icu_sedation_1cmt_infusion_4grp_biophase/models/run101.ext`
+   0.68s ok    read 8 final estimate(s) from .ext, OFV = -972.3482
+   0.68s stage reading the dataset
+   0.68s info  reading dataset `projects/067_icu_sedation_1cmt_infusion_4grp_biophase/models/../data/analysis.csv`
+   0.68s info  data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+   0.68s info  900 record(s) excluded by $DATA IGNORE/ACCEPT rules
+   0.68s ok    dataset accepted: 900 rows, 800 observations, 100 dose records, 100 subjects (0 without observations dropped)
+   0.68s info  carried into predictions.csv: DVID
+   0.68s ok    model: ADVAN1 TRANS2: one compartment; 4 THETA, 2 ETA, 1 EPS; 100 subjects, 800 observations
+   0.68s info  estimating 6 parameter(s) by foce_i (2 fixed); 2 ETA(s) integrated
+   0.69s info  initial OFV -972.3482
+   0.69s stage evaluation at the initial estimates (no estimation)
+   0.69s stage individual estimates and predictions
+   0.69s stage writing results
+   0.80s ok    8 publication plot(s) in plots/ (png, 2100×1500 px at 300 dpi)
+   0.81s ok    19 output file(s) written
+   0.81s info  fit complete — OFV -972.3482 (converged)
+   0.87s ok    6 goodness-of-fit plot(s) of run101 (PK model, concentrations (mg/L)) in gof/
+   0.87s ok    control stream parsed: 16 record(s), 19 $INPUT column(s), 9 THETA, 4 ETA, 1 EPS
+   0.87s info  reading dataset `projects/067_icu_sedation_1cmt_infusion_4grp_biophase/data/analysis.csv`
+   0.87s info  data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+   0.88s ok    dataset accepted: 1800 rows, 1700 observations, 100 dose records, 100 subjects (0 without observations dropped)
+   0.88s stage fitting the PK/PD model (run201, population PK parameters fixed)
+  10.33s ok    fit of run201: OFV = 2705.7641 after 31 iteration(s) (converged), THETA = [11.5121, 55.2282, 0.1567, 0.0160, 5.2955, 79.5985, 2.9883, 0.5053, 4.0591]
+  10.33s stage covariance step (observed information at the optimum)
+  10.56s stage goodness-of-fit plots of run201 (DVID 1: concentrations (mg/L))
+  10.56s info  command-line overrides applied: approximation=foce-i, seed=20262067
+  10.56s stage parsing the control stream
+  10.56s ok    control stream parsed: 16 record(s), 19 $INPUT column(s), 9 THETA, 4 ETA, 1 EPS
+  10.56s info  initial estimates from `projects/067_icu_sedation_1cmt_infusion_4grp_biophase/models/run201.ext`
+  10.56s ok    read 20 final estimate(s) from .ext, OFV = 2705.7640
+  10.56s stage reading the dataset
+  10.56s info  reading dataset `projects/067_icu_sedation_1cmt_infusion_4grp_biophase/models/../data/analysis.csv`
+  10.56s info  data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+  10.57s ok    dataset accepted: 1800 rows, 1700 observations, 100 dose records, 100 subjects (0 without observations dropped)
+  10.57s info  carried into predictions.csv: DVID
+  10.57s ok    model: ADVAN13: general nonlinear model ($DES) with 2 compartments (Dormand-Prince with automatic switch to Rosenbrock solver); 9 THETA, 4 ETA, 1 EPS; 100 subjects, 1700 observations
+  10.58s info  estimating 6 parameter(s) by foce_i (14 fixed); 4 ETA(s) integrated
+  10.61s info  initial OFV 2705.7641
+  10.61s stage evaluation at the initial estimates (no estimation)
+  10.61s stage individual estimates and predictions
+  10.62s stage writing results
+  10.63s info  goodness-of-fit plots: 800 observations; filter: DVID == 1
+  10.73s ok    10 publication plot(s) in plots/ (png, 2100×1500 px at 300 dpi)
+  10.74s ok    21 output file(s) written
+  10.74s info  fit complete — OFV 2705.7641 (converged)
+  10.79s ok    6 goodness-of-fit plot(s) of run201 (concentrations (mg/L)) in gof/
+  10.79s stage goodness-of-fit plots of run201 (DVID 2: responses)
+  10.79s info  command-line overrides applied: approximation=foce-i, seed=20262067
+  10.79s stage parsing the control stream
+  10.79s ok    control stream parsed: 16 record(s), 19 $INPUT column(s), 9 THETA, 4 ETA, 1 EPS
+  10.79s info  initial estimates from `projects/067_icu_sedation_1cmt_infusion_4grp_biophase/models/run201.ext`
+  10.79s ok    read 20 final estimate(s) from .ext, OFV = 2705.7640
+  10.79s stage reading the dataset
+  10.79s info  reading dataset `projects/067_icu_sedation_1cmt_infusion_4grp_biophase/models/../data/analysis.csv`
+  10.79s info  data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+  10.80s ok    dataset accepted: 1800 rows, 1700 observations, 100 dose records, 100 subjects (0 without observations dropped)
+  10.80s info  carried into predictions.csv: DVID
+  10.80s ok    model: ADVAN13: general nonlinear model ($DES) with 2 compartments (Dormand-Prince with automatic switch to Rosenbrock solver); 9 THETA, 4 ETA, 1 EPS; 100 subjects, 1700 observations
+  10.80s info  estimating 6 parameter(s) by foce_i (14 fixed); 4 ETA(s) integrated
+  10.84s info  initial OFV 2705.7641
+  10.84s stage evaluation at the initial estimates (no estimation)
+  10.84s stage individual estimates and predictions
+  10.86s stage writing results
+  10.86s info  goodness-of-fit plots: 900 observations; filter: DVID == 2
+  10.99s ok    10 publication plot(s) in plots/ (png, 2100×1500 px at 300 dpi)
+  11.00s ok    21 output file(s) written
+  11.00s info  fit complete — OFV 2705.7641 (converged)
+  11.07s ok    6 goodness-of-fit plot(s) of run201 (responses) in gof/
+Generated PK/PD project written to projects/067_icu_sedation_1cmt_infusion_4grp_biophase
+  1-compartment IV infusion, $DES (ADVAN13)
+  PD: effect compartment (biophase) with an Emax effect
+  group 1 Group 1          dose 100      25 subjects
+  group 2 Group 2          dose 200      25 subjects
+  group 3 Group 3          dose 300      25 subjects
+  group 4 Group 4          dose 400      25 subjects
+  models/run101 — PK model (concentrations, DVID = 1), OFV -972.348.
+  models/run201 — PK/PD model (effect compartment (biophase) with an Emax effect), OFV 2705.764: E0 5.2955 (truth 5), EMAX 79.5985 (truth 80), EC50 2.9883 (truth 3), KE0 0.5053 (truth 0.5).
+  gof/ — goodness-of-fit plots, one set per run and endpoint (DV vs PRED, DV vs IPRED, CWRES vs TIME, CWRES vs PRED, IWRES vs IPRED, and DV with IPRED vs TIME, or DV with PRED vs DOSE in a dose-response design): run101_base (PK model, concentrations (mg/L)); run201_conc (concentrations (mg/L)); run201_response (responses); each file name ends with the run and the endpoint, for example gof_dv_pred_run201_response.png.
+Next: nlmx fit projects/067_icu_sedation_1cmt_infusion_4grp_biophase/models/run201.ctl
+  11.08s ok    PK/PD project generated — total elapsed 11.08s

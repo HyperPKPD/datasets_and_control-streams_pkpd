@@ -1,0 +1,104 @@
+   0.00s stage generating the PK/PD design
+   0.00s info  PK/PD; 1-compartment oral (first-order absorption) with sigmoid Emax (Hill) direct effect; 3 group(s): Group 1 (34 × 50), Group 2 (33 × 100), Group 3 (33 × 200); 1 dose(s) every 24 h; 100 subject(s)
+   0.01s stage simulating the dataset from the truth model
+   0.01s ok    control stream parsed: 14 record(s), 19 $INPUT column(s), 10 THETA, 4 ETA, 1 EPS
+   0.01s info  reading dataset `projects/012_1cmt_oral_3grp_sigmoid_steep/data/analysis.csv`
+   0.01s info  data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+   0.02s ok    dataset accepted: 2000 rows, 1900 observations, 100 dose records, 100 subjects (0 without observations dropped)
+   0.02s info  reading dataset `projects/012_1cmt_oral_3grp_sigmoid_steep/data/analysis.csv`
+   0.02s info  data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+   0.03s ok    dataset accepted: 2000 rows, 1900 observations, 100 dose records, 100 subjects (0 without observations dropped)
+   0.03s ok    dataset: 100 subjects, 1900 observations (PK/PD)
+   0.03s ok    control stream parsed: 14 record(s), 19 $INPUT column(s), 5 THETA, 2 ETA, 1 EPS, 1 IGNORE and 0 ACCEPT condition(s)
+   0.03s info  reading dataset `projects/012_1cmt_oral_3grp_sigmoid_steep/data/analysis.csv`
+   0.03s info  data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+   0.03s info  1000 record(s) excluded by $DATA IGNORE/ACCEPT rules
+   0.03s ok    dataset accepted: 1000 rows, 900 observations, 100 dose records, 100 subjects (0 without observations dropped)
+   0.03s stage fitting the PK model (run101) to the concentrations
+   1.14s ok    fit of run101: OFV = -1294.3255 after 15 iteration(s) (converged), THETA = [3.1400, 39.0681, 1.0699, 0.1605, 0.0164]
+   1.14s stage covariance step (observed information at the optimum)
+   1.44s info  transcript: projects/012_1cmt_oral_3grp_sigmoid_steep/log_8920104753.txt
+   1.44s stage goodness-of-fit plots of run101 (PK model, concentrations (mg/L))
+   1.44s info  command-line overrides applied: approximation=foce-i, seed=20262012
+   1.44s stage parsing the control stream
+   1.45s ok    control stream parsed: 14 record(s), 19 $INPUT column(s), 5 THETA, 2 ETA, 1 EPS, 1 IGNORE and 0 ACCEPT condition(s)
+   1.45s info  initial estimates from `projects/012_1cmt_oral_3grp_sigmoid_steep/models/run101.ext`
+   1.45s ok    read 9 final estimate(s) from .ext, OFV = -1294.3250
+   1.45s stage reading the dataset
+   1.45s info  reading dataset `projects/012_1cmt_oral_3grp_sigmoid_steep/models/../data/analysis.csv`
+   1.45s info  data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+   1.45s info  1000 record(s) excluded by $DATA IGNORE/ACCEPT rules
+   1.45s ok    dataset accepted: 1000 rows, 900 observations, 100 dose records, 100 subjects (0 without observations dropped)
+   1.45s info  carried into predictions.csv: DVID
+   1.45s ok    model: ADVAN2 TRANS2: one compartment with first-order absorption; 5 THETA, 2 ETA, 1 EPS; 100 subjects, 900 observations
+   1.45s info  estimating 7 parameter(s) by foce_i (2 fixed); 2 ETA(s) integrated
+   1.47s info  initial OFV -1294.3255
+   1.47s stage evaluation at the initial estimates (no estimation)
+   1.47s stage individual estimates and predictions
+   1.48s stage writing results
+   1.63s ok    8 publication plot(s) in plots/ (png, 2100×1500 px at 300 dpi)
+   1.64s ok    19 output file(s) written
+   1.64s info  fit complete — OFV -1294.3255 (converged)
+   1.72s ok    6 goodness-of-fit plot(s) of run101 (PK model, concentrations (mg/L)) in gof/
+   1.72s ok    control stream parsed: 14 record(s), 19 $INPUT column(s), 10 THETA, 4 ETA, 1 EPS
+   1.72s info  reading dataset `projects/012_1cmt_oral_3grp_sigmoid_steep/data/analysis.csv`
+   1.72s info  data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+   1.73s ok    dataset accepted: 2000 rows, 1900 observations, 100 dose records, 100 subjects (0 without observations dropped)
+   1.73s stage fitting the PK/PD model (run201, population PK parameters fixed)
+   8.94s ok    fit of run201: OFV = 434.1351 after 25 iteration(s) (converged), THETA = [3.1400, 39.0681, 1.0699, 0.1605, 0.0164, 9.9224, 19.7920, 1.4789, 3.9348, 0.9943]
+   8.94s stage covariance step (observed information at the optimum)
+   9.92s stage goodness-of-fit plots of run201 (DVID 1: concentrations (mg/L))
+   9.92s info  command-line overrides applied: approximation=foce-i, seed=20262012
+   9.92s stage parsing the control stream
+   9.92s ok    control stream parsed: 14 record(s), 19 $INPUT column(s), 10 THETA, 4 ETA, 1 EPS
+   9.92s info  initial estimates from `projects/012_1cmt_oral_3grp_sigmoid_steep/models/run201.ext`
+   9.92s ok    read 21 final estimate(s) from .ext, OFV = 434.1351
+   9.92s stage reading the dataset
+   9.92s info  reading dataset `projects/012_1cmt_oral_3grp_sigmoid_steep/models/../data/analysis.csv`
+   9.92s info  data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+   9.93s ok    dataset accepted: 2000 rows, 1900 observations, 100 dose records, 100 subjects (0 without observations dropped)
+   9.93s info  carried into predictions.csv: DVID
+   9.93s ok    model: ADVAN2 TRANS2: one compartment with first-order absorption; 10 THETA, 4 ETA, 1 EPS; 100 subjects, 1900 observations
+   9.93s info  estimating 7 parameter(s) by foce_i (14 fixed); 4 ETA(s) integrated
+   9.96s info  initial OFV 434.1351
+   9.97s stage evaluation at the initial estimates (no estimation)
+   9.97s stage individual estimates and predictions
+   9.98s stage writing results
+   9.98s info  goodness-of-fit plots: 900 observations; filter: DVID == 1
+  10.15s ok    10 publication plot(s) in plots/ (png, 2100×1500 px at 300 dpi)
+  10.16s ok    21 output file(s) written
+  10.16s info  fit complete — OFV 434.1351 (converged)
+  10.22s ok    6 goodness-of-fit plot(s) of run201 (concentrations (mg/L)) in gof/
+  10.22s stage goodness-of-fit plots of run201 (DVID 2: responses)
+  10.22s info  command-line overrides applied: approximation=foce-i, seed=20262012
+  10.22s stage parsing the control stream
+  10.22s ok    control stream parsed: 14 record(s), 19 $INPUT column(s), 10 THETA, 4 ETA, 1 EPS
+  10.22s info  initial estimates from `projects/012_1cmt_oral_3grp_sigmoid_steep/models/run201.ext`
+  10.22s ok    read 21 final estimate(s) from .ext, OFV = 434.1351
+  10.22s stage reading the dataset
+  10.22s info  reading dataset `projects/012_1cmt_oral_3grp_sigmoid_steep/models/../data/analysis.csv`
+  10.22s info  data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+  10.23s ok    dataset accepted: 2000 rows, 1900 observations, 100 dose records, 100 subjects (0 without observations dropped)
+  10.28s info  carried into predictions.csv: DVID
+  10.28s ok    model: ADVAN2 TRANS2: one compartment with first-order absorption; 10 THETA, 4 ETA, 1 EPS; 100 subjects, 1900 observations
+  10.28s info  estimating 7 parameter(s) by foce_i (14 fixed); 4 ETA(s) integrated
+  10.31s info  initial OFV 434.1351
+  10.31s stage evaluation at the initial estimates (no estimation)
+  10.31s stage individual estimates and predictions
+  10.33s stage writing results
+  10.33s info  goodness-of-fit plots: 1000 observations; filter: DVID == 2
+  10.47s ok    10 publication plot(s) in plots/ (png, 2100×1500 px at 300 dpi)
+  10.48s ok    21 output file(s) written
+  10.48s info  fit complete — OFV 434.1351 (converged)
+  10.54s ok    6 goodness-of-fit plot(s) of run201 (responses) in gof/
+Generated PK/PD project written to projects/012_1cmt_oral_3grp_sigmoid_steep
+  1-compartment oral (first-order absorption)
+  PD: sigmoid Emax (Hill) direct effect
+  group 1 Group 1          dose 50       34 subjects
+  group 2 Group 2          dose 100      33 subjects
+  group 3 Group 3          dose 200      33 subjects
+  models/run101 — PK model (concentrations, DVID = 1), OFV -1294.325.
+  models/run201 — PK/PD model (sigmoid Emax (Hill) direct effect), OFV 434.135: E0 9.9224 (truth 10), EMAX 19.792 (truth 20), EC50 1.4789 (truth 1.5), HILL 3.9348 (truth 4).
+  gof/ — goodness-of-fit plots, one set per run and endpoint (DV vs PRED, DV vs IPRED, CWRES vs TIME, CWRES vs PRED, IWRES vs IPRED, and DV with IPRED vs TIME, or DV with PRED vs DOSE in a dose-response design): run101_base (PK model, concentrations (mg/L)); run201_conc (concentrations (mg/L)); run201_response (responses); each file name ends with the run and the endpoint, for example gof_dv_pred_run201_response.png.
+Next: nlmx fit projects/012_1cmt_oral_3grp_sigmoid_steep/models/run201.ctl
+  10.55s ok    PK/PD project generated — total elapsed 10.55s

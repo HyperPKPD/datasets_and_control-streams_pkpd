@@ -1,0 +1,140 @@
+   0.00s stage generating the PK/PD design
+   0.00s info  PK/PD; 1-compartment oral (first-order absorption) with Emax direct effect; 3 group(s): Group 1 (34 × 25), Group 2 (33 × 50), Group 3 (33 × 100); 1 dose(s) every 24 h; 100 subject(s)
+   0.01s stage simulating the dataset from the truth model
+   0.01s ok    control stream parsed: 15 record(s), 19 $INPUT column(s), 9 THETA, 4 ETA, 1 EPS
+   0.01s info  reading dataset `projects/056_1cmt_oral_3grp_emax_saem/data/analysis.csv`
+   0.01s info  data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+   0.02s ok    dataset accepted: 2000 rows, 1900 observations, 100 dose records, 100 subjects (0 without observations dropped)
+   0.02s info  reading dataset `projects/056_1cmt_oral_3grp_emax_saem/data/analysis.csv`
+   0.02s info  data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+   0.02s ok    dataset accepted: 2000 rows, 1900 observations, 100 dose records, 100 subjects (0 without observations dropped)
+   0.02s ok    dataset: 100 subjects, 1900 observations (PK/PD)
+   0.02s ok    control stream parsed: 15 record(s), 19 $INPUT column(s), 5 THETA, 2 ETA, 1 EPS, 1 IGNORE and 0 ACCEPT condition(s)
+   0.02s info  reading dataset `projects/056_1cmt_oral_3grp_emax_saem/data/analysis.csv`
+   0.02s info  data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+   0.03s info  1000 record(s) excluded by $DATA IGNORE/ACCEPT rules
+   0.03s ok    dataset accepted: 1000 rows, 900 observations, 100 dose records, 100 subjects (0 without observations dropped)
+   0.03s stage fitting the PK model (run101) to the concentrations
+   0.04s stage SAEM fit of run101 (2 chain(s), burn-in up to 1000 with a stationarity test, 300 accumulation iterations)
+   0.04s info  SAEM: ETA(1) is MU-linked to THETA(1) (log), updated in closed form
+   0.04s info  SAEM: ETA(2) is MU-linked to THETA(2) (log), updated in closed form
+   0.05s info  SAEM burn-in iteration    1: objective -3423.900  acceptance 0.01/0.18/0.45
+   0.70s info  SAEM burn-in iteration   50: objective -3519.676  acceptance 0.04/0.43/0.42
+   1.31s info  SAEM burn-in iteration  100: objective -3527.688  acceptance 0.04/0.42/0.41
+   1.31s ok    SAEM: burn-in stationary after 100 iterations; accumulating for 300
+   1.90s info  SAEM accumulation iteration   50: objective -3528.943  acceptance 0.04/0.39/0.39
+   2.54s info  SAEM accumulation iteration  100: objective -3502.764  acceptance 0.05/0.36/0.40
+   3.20s info  SAEM accumulation iteration  150: objective -3502.024  acceptance 0.05/0.43/0.40
+   3.79s info  SAEM accumulation iteration  200: objective -3531.655  acceptance 0.05/0.37/0.41
+   4.38s info  SAEM accumulation iteration  250: objective -3534.079  acceptance 0.04/0.46/0.42
+   5.04s info  SAEM accumulation iteration  300: objective -3502.071  acceptance 0.03/0.43/0.42
+   5.15s ok    SAEM fit of run101: OFV = -2680.2829 (importance sampling) after 400 iteration(s) (converged), THETA = [3.4416, 42.4562, 1.0960, 0.1552, 0.0149]
+   5.15s stage covariance step (importance-sampling objective at fixed draws)
+  11.34s info  transcript: projects/056_1cmt_oral_3grp_emax_saem/log_1979637069.txt
+  11.34s stage goodness-of-fit plots of run101 (PK model, concentrations (mg/L))
+  11.34s info  command-line overrides applied: approximation=saem, seed=20262053
+  11.34s stage parsing the control stream
+  11.34s ok    control stream parsed: 15 record(s), 19 $INPUT column(s), 5 THETA, 2 ETA, 1 EPS, 1 IGNORE and 0 ACCEPT condition(s)
+  11.34s info  initial estimates from `projects/056_1cmt_oral_3grp_emax_saem/models/run101.ext`
+  11.34s ok    read 9 final estimate(s) from .ext, OFV = -2680.2830
+  11.34s stage reading the dataset
+  11.34s info  reading dataset `projects/056_1cmt_oral_3grp_emax_saem/models/../data/analysis.csv`
+  11.34s info  data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+  11.34s info  1000 record(s) excluded by $DATA IGNORE/ACCEPT rules
+  11.34s ok    dataset accepted: 1000 rows, 900 observations, 100 dose records, 100 subjects (0 without observations dropped)
+  11.34s info  carried into predictions.csv: DVID
+  11.34s ok    model: ADVAN2 TRANS2: one compartment with first-order absorption; 5 THETA, 2 ETA, 1 EPS; 100 subjects, 900 observations
+  11.34s info  estimating 7 parameter(s) by saem (2 fixed); 2 ETA(s) integrated
+  11.46s info  initial OFV -2679.7808 (importance sampling)
+  11.46s stage evaluation at the initial estimates (no estimation)
+  11.46s stage objective by importance sampling (300 draws per subject)
+  11.57s ok    OFV -2679.7808 (importance sampling)
+  11.57s stage individual estimates and predictions
+  11.57s stage writing results
+  11.68s ok    8 publication plot(s) in plots/ (png, 2100×1500 px at 300 dpi)
+  11.68s ok    19 output file(s) written
+  11.68s info  fit complete — OFV -2679.7808 (converged)
+  11.74s ok    6 goodness-of-fit plot(s) of run101 (PK model, concentrations (mg/L)) in gof/
+  11.74s ok    control stream parsed: 15 record(s), 19 $INPUT column(s), 9 THETA, 4 ETA, 1 EPS
+  11.74s info  reading dataset `projects/056_1cmt_oral_3grp_emax_saem/data/analysis.csv`
+  11.74s info  data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+  11.74s ok    dataset accepted: 2000 rows, 1900 observations, 100 dose records, 100 subjects (0 without observations dropped)
+  11.74s stage fitting the PK/PD model (run201, population PK parameters fixed)
+  11.77s stage SAEM fit of run201 (2 chain(s), burn-in up to 1000 with a stationarity test, 300 accumulation iterations)
+  11.78s info  SAEM: ETA(3) is MU-linked to THETA(6) (log), updated in closed form
+  11.78s info  SAEM: ETA(4) is MU-linked to THETA(8) (log), updated in closed form
+  11.80s info  SAEM burn-in iteration    1: objective -3031.910  acceptance 0.00/0.02/0.34
+  13.35s info  SAEM burn-in iteration   50: objective -2813.799  acceptance 0.01/0.44/0.38
+  15.01s info  SAEM burn-in iteration  100: objective -2874.805  acceptance 0.01/0.41/0.38
+  16.46s info  SAEM burn-in iteration  150: objective -2858.409  acceptance 0.00/0.38/0.39
+  17.93s info  SAEM burn-in iteration  200: objective -2903.158  acceptance 0.01/0.46/0.39
+  19.53s info  SAEM burn-in iteration  250: objective -2910.111  acceptance 0.00/0.39/0.38
+  21.08s info  SAEM burn-in iteration  300: objective -2874.092  acceptance 0.00/0.40/0.40
+  21.08s ok    SAEM: burn-in stationary after 300 iterations; accumulating for 300
+  22.52s info  SAEM accumulation iteration   50: objective -2914.596  acceptance 0.00/0.40/0.39
+  23.99s info  SAEM accumulation iteration  100: objective -2888.799  acceptance 0.01/0.40/0.40
+  25.55s info  SAEM accumulation iteration  150: objective -2880.246  acceptance 0.01/0.38/0.40
+  26.98s info  SAEM accumulation iteration  200: objective -2910.346  acceptance 0.00/0.41/0.39
+  28.54s info  SAEM accumulation iteration  250: objective -2887.080  acceptance 0.01/0.38/0.40
+  30.05s info  SAEM accumulation iteration  300: objective -2870.531  acceptance 0.01/0.35/0.42
+  30.36s ok    SAEM fit of run201: OFV = -1176.3818 (importance sampling) after 600 iteration(s) (converged), THETA = [3.4416, 42.4562, 1.0960, 0.1552, 0.0149, 10.3291, 20.0204, 1.0361, 0.9933]
+  30.36s stage covariance step (importance-sampling objective at fixed draws)
+  41.90s stage goodness-of-fit plots of run201 (DVID 1: concentrations (mg/L))
+  41.90s info  command-line overrides applied: approximation=saem, seed=20262053
+  41.90s stage parsing the control stream
+  41.90s ok    control stream parsed: 15 record(s), 19 $INPUT column(s), 9 THETA, 4 ETA, 1 EPS
+  41.90s info  initial estimates from `projects/056_1cmt_oral_3grp_emax_saem/models/run201.ext`
+  41.90s ok    read 20 final estimate(s) from .ext, OFV = -1176.3820
+  41.90s stage reading the dataset
+  41.90s info  reading dataset `projects/056_1cmt_oral_3grp_emax_saem/models/../data/analysis.csv`
+  41.90s info  data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+  41.91s ok    dataset accepted: 2000 rows, 1900 observations, 100 dose records, 100 subjects (0 without observations dropped)
+  41.91s info  carried into predictions.csv: DVID
+  41.91s ok    model: ADVAN2 TRANS2: one compartment with first-order absorption; 9 THETA, 4 ETA, 1 EPS; 100 subjects, 1900 observations
+  41.91s info  estimating 6 parameter(s) by saem (14 fixed); 4 ETA(s) integrated
+  42.22s info  initial OFV -1176.1516 (importance sampling)
+  42.22s stage evaluation at the initial estimates (no estimation)
+  42.22s stage objective by importance sampling (300 draws per subject)
+  42.46s ok    OFV -1176.1516 (importance sampling)
+  42.46s stage individual estimates and predictions
+  42.47s stage writing results
+  42.47s info  goodness-of-fit plots: 900 observations; filter: DVID == 1
+  42.59s ok    10 publication plot(s) in plots/ (png, 2100×1500 px at 300 dpi)
+  42.60s ok    21 output file(s) written
+  42.60s info  fit complete — OFV -1176.1516 (converged)
+  42.65s ok    6 goodness-of-fit plot(s) of run201 (concentrations (mg/L)) in gof/
+  42.65s stage goodness-of-fit plots of run201 (DVID 2: responses)
+  42.65s info  command-line overrides applied: approximation=saem, seed=20262053
+  42.65s stage parsing the control stream
+  42.65s ok    control stream parsed: 15 record(s), 19 $INPUT column(s), 9 THETA, 4 ETA, 1 EPS
+  42.65s info  initial estimates from `projects/056_1cmt_oral_3grp_emax_saem/models/run201.ext`
+  42.65s ok    read 20 final estimate(s) from .ext, OFV = -1176.3820
+  42.65s stage reading the dataset
+  42.65s info  reading dataset `projects/056_1cmt_oral_3grp_emax_saem/models/../data/analysis.csv`
+  42.65s info  data columns as NONMEM reads them ($INPUT by position): 19 kept, 0 renamed, 0 dropped, 0 not in $INPUT
+  42.66s ok    dataset accepted: 2000 rows, 1900 observations, 100 dose records, 100 subjects (0 without observations dropped)
+  42.66s info  carried into predictions.csv: DVID
+  42.66s ok    model: ADVAN2 TRANS2: one compartment with first-order absorption; 9 THETA, 4 ETA, 1 EPS; 100 subjects, 1900 observations
+  42.66s info  estimating 6 parameter(s) by saem (14 fixed); 4 ETA(s) integrated
+  42.93s info  initial OFV -1176.1516 (importance sampling)
+  42.93s stage evaluation at the initial estimates (no estimation)
+  42.93s stage objective by importance sampling (300 draws per subject)
+  43.21s ok    OFV -1176.1516 (importance sampling)
+  43.21s stage individual estimates and predictions
+  43.21s stage writing results
+  43.22s info  goodness-of-fit plots: 1000 observations; filter: DVID == 2
+  43.38s ok    10 publication plot(s) in plots/ (png, 2100×1500 px at 300 dpi)
+  43.39s ok    21 output file(s) written
+  43.39s info  fit complete — OFV -1176.1516 (converged)
+  43.45s ok    6 goodness-of-fit plot(s) of run201 (responses) in gof/
+Generated PK/PD project written to projects/056_1cmt_oral_3grp_emax_saem
+  1-compartment oral (first-order absorption)
+  PD: Emax direct effect
+  group 1 Group 1          dose 25       34 subjects
+  group 2 Group 2          dose 50       33 subjects
+  group 3 Group 3          dose 100      33 subjects
+  models/run101 — PK model (concentrations, DVID = 1), OFV -2680.283.
+  models/run201 — PK/PD model (Emax direct effect), OFV -1176.382: E0 10.3291 (truth 10), EMAX 20.0204 (truth 20), EC50 1.0361 (truth 1).
+  gof/ — goodness-of-fit plots, one set per run and endpoint (DV vs PRED, DV vs IPRED, CWRES vs TIME, CWRES vs PRED, IWRES vs IPRED, and DV with IPRED vs TIME, or DV with PRED vs DOSE in a dose-response design): run101_base (PK model, concentrations (mg/L)); run201_conc (concentrations (mg/L)); run201_response (responses); each file name ends with the run and the endpoint, for example gof_dv_pred_run201_response.png.
+Next: nlmx fit projects/056_1cmt_oral_3grp_emax_saem/models/run201.ctl
+  43.46s ok    PK/PD project generated — total elapsed 43.46s
